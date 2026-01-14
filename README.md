@@ -1,6 +1,5 @@
 # go-epl
 
-Concurrent web server in Go with thread-safe operations, background worker, and graceful shutdown.
 
 ## Endpoints
 - `POST /data` - store JSON key/value pairs
@@ -30,3 +29,4 @@ curl http://localhost:8080/stats
 # Delete key
 curl -X DELETE http://localhost:8080/data/name
 ```
+
